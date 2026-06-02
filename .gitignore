@@ -1,0 +1,33 @@
+# TensorFlow / Keras saved models
+*.h5
+*.hdf5
+*.keras
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+*.ipynb
+
+# Plots / figures (optional – you can keep them)
+# figure_*.png
+
+# Ignore saved models (large files)
+*.pkl
+*.h5
+*.joblib
